@@ -6,17 +6,16 @@
 </h1>
 
 <p align="center">
-  A web platform to manage internships at ISTEC: companies publish offers, students apply, and supervisors follow each internship from placement to final grade.
+  A web platform to manage internships at ISTEC: companies register and their supervisors publish offers, students apply, and supervisors and professors follow each internship from placement to final grade.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Inertia.js-9553E9?logo=inertia&logoColor=white" alt="Inertia.js" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
 </p>
 
 <p align="center">
@@ -27,39 +26,41 @@
 
 ## Tech stack
 
-| Area | Technology |
-| --- | --- |
-| Backend | [Laravel](https://laravel.com/) 13 (PHP `^8.3`) |
-| Frontend | React, [Tailwind CSS](https://tailwindcss.com/) 4, [Vite](https://vite.dev/) |
-| Database | PostgreSQL ([Supabase](https://supabase.com/)) |
-| Authentication | Email and password (all users) or Google OAuth2 with the ISTEC institutional email (students, professors and coordinators) |
-| Hosting | [Vercel](https://vercel.com/) |
-| Testing | PHPUnit |
-| Prototyping | Figma |
+| Area                     | Technology                                                                                                                                                                                                                              |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Backend                  | [Laravel](https://laravel.com/) 13 (PHP `^8.3`)                                                                                                                                                                                         |
+| Frontend                 | [React](https://react.dev/) 19 with TypeScript, [Inertia.js](https://inertiajs.com/), [Tailwind CSS](https://tailwindcss.com/) 4, [shadcn/ui](https://ui.shadcn.com/) and [Vite](https://vite.dev/) (Laravel React starter kit)         |
+| Database                 | PostgreSQL ([Supabase](https://supabase.com/))                                                                                                                                                                                          |
+| Authentication           | [Laravel Fortify](https://laravel.com/docs/fortify): email and password with email verification and two-factor authentication (all users), and Google OAuth2 with the ISTEC institutional email (students, professors and coordinators) |
+| Hosting                  | [Vercel](https://vercel.com/)                                                                                                                                                                                                           |
+| Testing and code quality | PHPUnit, Laravel Pint, Larastan                                                                                                                                                                                                         |
+| Prototyping              | Figma                                                                                                                                                                                                                                   |
 
 ## Project structure
 
 ```
-Gestor-de-Estagios-ISTEC/
-├── app/              # models, controllers, policies
+ISTEConnect/
+├── app/              # models, controllers, notifications, Fortify actions
 ├── config/           # application configuration
 ├── database/
 │   ├── factories/    # model factories
 │   ├── migrations/   # database schema
 │   └── seeders/      # sample data
 ├── public/           # web root
-├── resources/        # frontend (views, JS, CSS)
-├── routes/           # web and API routes
+├── resources/
+│   ├── css/          # Tailwind styles
+│   └── js/           # React pages, layouts and components
+├── routes/           # web and settings routes
 └── tests/            # automated tests
 ```
 
 ## Acknowledgements
 
-- [Laravel](https://laravel.com/), [React](https://react.dev/), [Tailwind CSS](https://tailwindcss.com/) and the open-source packages listed in `composer.json` and `package.json`.
+- [Laravel](https://laravel.com/), [React](https://react.dev/), [Inertia.js](https://inertiajs.com/), [Tailwind CSS](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/) and the open-source packages listed in `composer.json` and `package.json`.
 
 ## License
 
-The source code of this project was written for a course assignment; all rights reserved by the authors. The ISTEC name and logo belong to ISTEC and are not covered by this license.
+The source code of this project was written for a course assignment; all rights reserved by the authors (see [LICENSE](LICENSE)). The ISTEC name and logo belong to ISTEC and are not covered by this license.
 
 ## Disclaimer
 
